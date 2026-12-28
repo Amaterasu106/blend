@@ -12,11 +12,11 @@ val signingProps = Properties().apply {
 }
 
 android {
-    namespace = "com.nudge.edge"
+    namespace = "com.blend.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.nudge.edge"
+        applicationId = "com.blend.app"
         minSdk = 26
         targetSdk = 35
         versionCode = 6
@@ -45,12 +45,12 @@ android {
 
     signingConfigs {
         create("release") {
-            val keystoreFile = rootProject.file("keystore/nudge-edge-release.jks")
+            val keystoreFile = rootProject.file("keystore/blend-release.jks")
             if (keystoreFile.exists()) {
                 storeFile = keystoreFile
-                storePassword = System.getenv("NUDGE_STORE_PASS") ?: signingProps.getProperty("storePassword")
-                keyAlias = System.getenv("NUDGE_KEY_ALIAS") ?: signingProps.getProperty("keyAlias")
-                keyPassword = System.getenv("NUDGE_KEY_PASS") ?: signingProps.getProperty("keyPassword")
+                storePassword = System.getenv("BLEND_STORE_PASS") ?: signingProps.getProperty("storePassword")
+                keyAlias = System.getenv("BLEND_KEY_ALIAS") ?: signingProps.getProperty("keyAlias")
+                keyPassword = System.getenv("BLEND_KEY_PASS") ?: signingProps.getProperty("keyPassword")
                 enableV1Signing = true
                 enableV2Signing = true
                 enableV3Signing = true
@@ -63,7 +63,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             isDebuggable = false
-            if (rootProject.file("keystore/nudge-edge-release.jks").exists()) {
+            if (rootProject.file("keystore/blend-release.jks").exists()) {
                 signingConfig = signingConfigs.getByName("release")
             }
             proguardFiles(

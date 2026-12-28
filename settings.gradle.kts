@@ -16,5 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NudgeEdge"
+rootProject.name = "BLEND"
 include(":app")

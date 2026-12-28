@@ -27,13 +27,13 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="false"
-        android:theme="@style/Theme.NudgeEdge">
+        android:theme="@style/Theme.Blend">
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
             android:launchMode="singleTask"
-            android:theme="@style/Theme.NudgeEdge">
+            android:theme="@style/Theme.Blend">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -42,7 +42,7 @@
 
         <!-- Foreground Edge Overlay Service (Android 14/15 specialUse compliant) -->
         <service
-            android:name=".service.NudgeOverlayService"
+            android:name=".service.BlendOverlayService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="specialUse">

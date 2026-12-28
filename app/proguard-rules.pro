@@ -1,12 +1,12 @@
-# Nudge Edge — R8 / ProGuard rules
+# BLEND — R8 / ProGuard rules
 -keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
 
 # Keep Compose View / Service entry points intact
--keep class com.nudge.edge.MainActivity { *; }
--keep class com.nudge.edge.service.NudgeOverlayService { *; }
--keep class com.nudge.edge.service.EdgeLockAccessibilityService { *; }
--keep class com.nudge.edge.service.BootReceiver { *; }
--keep class com.nudge.edge.ai.ProcessTextActivity { *; }
+-keep class com.blend.app.MainActivity { *; }
+-keep class com.blend.app.service.BlendOverlayService { *; }
+-keep class com.blend.app.service.EdgeLockAccessibilityService { *; }
+-keep class com.blend.app.service.BootReceiver { *; }
+-keep class com.blend.app.ai.ProcessTextActivity { *; }
 
 # Keep DataStore protobuf internals safe
 -keepclassmembers class * extends androidx.datastore.preferences.protobuf.GeneratedMessageLite {

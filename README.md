@@ -20,14 +20,14 @@ Zero-bloat, pure OLED (`#000000` / `#FFFFFF`) Android edge-overlay switcher and 
   - **Pinned Apps Drawer**: Launch up to 5 user-selected apps with drag-to-reorder.
   - **VOL / BRI & Quick Actions**: Dual rounded volume/brightness sliders, flashlight, auto-rotate, screenshot, and double-tap screen lock (`AccessibilityService`).
 - **Two Flavors**:
-  - `offline` (`com.nudge.edge`): Zero `INTERNET` permission, zero ads, zero telemetry.
-  - `ai` (`com.nudge.edge.ai`): Bring-Your-Own-Key floating AI bubble and Ask Screen overlay.
+  - `offline` (`com.blend.app`): Zero `INTERNET` permission, zero ads, zero telemetry.
+  - `ai` (`com.blend.app.ai`): Bring-Your-Own-Key floating AI bubble and Ask Screen overlay.
 - **OLED Companion App**: Pure black/white adaptive light & dark themes, live screen placement map, backup/restore JSON, and Creator Studio (`@amaterasu_106`).
 
 ## Downloads (v1.5.0)
 Signed release APKs are included in [`releases/v1.5.0/`](releases/v1.5.0):
-- [BLEND-v1.5.0-offline-release.apk](releases/v1.5.0/BLEND-v1.5.0-offline-release.apk) (`com.nudge.edge` — zero `INTERNET` permission)
-- [BLEND-v1.5.0-ai-release.apk](releases/v1.5.0/BLEND-v1.5.0-ai-release.apk) (`com.nudge.edge.ai` — BYO-Key AI + Screen Ask)
+- [BLEND-v1.5.0-offline-release.apk](releases/v1.5.0/BLEND-v1.5.0-offline-release.apk) (`com.blend.app` — zero `INTERNET` permission)
+- [BLEND-v1.5.0-ai-release.apk](releases/v1.5.0/BLEND-v1.5.0-ai-release.apk) (`com.blend.app.ai` — BYO-Key AI + Screen Ask)
 
 ## Build
 ```bash
@@ -38,4 +38,4 @@ gradle assembleOfflineRelease
 gradle assembleAiRelease
 ```
 
-For release signing without committing secrets, configure `NUDGE_STORE_PASS`, `NUDGE_KEY_ALIAS`, and `NUDGE_KEY_PASS` environment variables (or `keystore/signing.properties`, ignored by git) alongside `keystore/nudge-edge-release.jks`.
+For release signing without committing secrets, configure `BLEND_STORE_PASS`, `BLEND_KEY_ALIAS`, and `BLEND_KEY_PASS` environment variables (or `keystore/signing.properties`, ignored by git) alongside `keystore/blend-release.jks`.
