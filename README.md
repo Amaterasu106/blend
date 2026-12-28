@@ -1,0 +1,26 @@
+# BLEND
+
+Zero-bloat, pure OLED (`#000000` / `#FFFFFF`) Android edge-overlay switcher and quick-control launcher written in **Kotlin + Jetpack Compose** (minSdk 26, targetSdk 35).
+
+## Features
+- **Edge-Blended Notch & Circle Dial UI**: Organic S-curve edge capsule and Hakuspace-inspired segmented Circle Dial overlay.
+- **Customizable Per-Capsule Workflows**: Start with zero default capsules and create unlimited capsules with selectable **UI Appearance** (`Blend Capsule` or `Circle Dial`), **Features Shown** (`Mode`, `Apps`, `VOL/BRI`, `Actions`, and `AI` in `BLEND AI`), and **Toggle Gesture** (`Press`, `Press & Hold`, or `Both`).
+- **System Controls**:
+  - **Sound Mode Wheel**: Normal, Vibrate, and Silent (`AudioManager` + DND policy permission support).
+  - **Pinned Apps Drawer**: Launch up to 5 user-selected apps with drag-to-reorder.
+  - **VOL / BRI & Quick Actions**: Dual rounded volume/brightness sliders, flashlight, auto-rotate, screenshot, and double-tap screen lock (`AccessibilityService`).
+- **Two Flavors**:
+  - `offline` (`com.nudge.edge`): Zero `INTERNET` permission, zero ads, zero telemetry.
+  - `ai` (`com.nudge.edge.ai`): Bring-Your-Own-Key floating AI bubble and Ask Screen overlay.
+- **OLED Companion App**: Pure black/white adaptive light & dark themes, live screen placement map, backup/restore JSON, and Creator Studio (`@amaterasu_106`).
+
+## Build
+```bash
+# Offline release APK
+gradle assembleOfflineRelease
+
+# AI release APK
+gradle assembleAiRelease
+```
+
+For release signing without committing secrets, configure `NUDGE_STORE_PASS`, `NUDGE_KEY_ALIAS`, and `NUDGE_KEY_PASS` environment variables (or `keystore/signing.properties`, ignored by git) alongside `keystore/nudge-edge-release.jks`.

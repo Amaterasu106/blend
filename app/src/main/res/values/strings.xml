@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_channel_name">Edge Handle Service</string>
+    <string name="notification_channel_desc">Keeps the minimal OLED edge capsule responsive across apps.</string>
+    <string name="notification_title">BLEND active</string>
+    <string name="notification_text">Tap or pull the edge handle to open quick controls.</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_settings">Settings</string>
+    <string name="accessibility_service_label">BLEND Lock &amp; Actions</string>
+    <string name="accessibility_service_description">Used exclusively for Double-Tap Screen Lock, Quick Screenshot, and user-initiated RAM-only Ask About Screen capture. Never reads view trees, passwords, or background touches.</string>
+</resources>

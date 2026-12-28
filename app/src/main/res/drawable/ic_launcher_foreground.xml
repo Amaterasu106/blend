@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle inner border frame representing OLED display edge -->
+    <path
+        android:fillColor="#15171D"
+        android:pathData="M34,24 L74,24 C79.5,24 84,28.5 84,34 L84,74 C84,79.5 79.5,84 74,84 L34,84 C28.5,84 24,79.5 24,74 L24,34 C24,28.5 28.5,24 34,24 Z" />
+    <!-- Organic cubic-bezier S-curve edge notch melting from right bezel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,28 C84,37 62,38 62,54 C62,70 84,71 84,80 L84,28 Z" />
+    <!-- Minimal centered dot inside the notch -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M73.5,54 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
+</vector>
