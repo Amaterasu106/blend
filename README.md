@@ -14,6 +14,11 @@ Zero-bloat, pure OLED (`#000000` / `#FFFFFF`) Android edge-overlay switcher and 
   - `ai` (`com.nudge.edge.ai`): Bring-Your-Own-Key floating AI bubble and Ask Screen overlay.
 - **OLED Companion App**: Pure black/white adaptive light & dark themes, live screen placement map, backup/restore JSON, and Creator Studio (`@amaterasu_106`).
 
+## Downloads (v1.5.0)
+Signed release APKs are included in [`releases/v1.5.0/`](releases/v1.5.0):
+- [BLEND-v1.5.0-offline-release.apk](releases/v1.5.0/BLEND-v1.5.0-offline-release.apk) (`com.nudge.edge` — zero `INTERNET` permission)
+- [BLEND-v1.5.0-ai-release.apk](releases/v1.5.0/BLEND-v1.5.0-ai-release.apk) (`com.nudge.edge.ai` — BYO-Key AI + Screen Ask)
+
 ## Build
 ```bash
 # Offline release APK

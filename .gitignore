@@ -13,5 +13,6 @@ keystore/
 *.jks
 *.keystore
 *.apk
+!releases/**/*.apk
 *.ap_
 *.aab
