@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/blend-logo.png" width="160" alt="BLEND Logo" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/blend-logo-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/blend-logo.png" />
+    <img src="assets/blend-logo.png" width="160" alt="BLEND Logo" />
+  </picture>
 </p>
 
 # BLEND
