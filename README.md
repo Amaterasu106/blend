@@ -2,6 +2,12 @@
 
 Zero-bloat, pure OLED (`#000000` / `#FFFFFF`) Android edge-overlay switcher and quick-control launcher written in **Kotlin + Jetpack Compose** (minSdk 26, targetSdk 35).
 
+## Screenshots
+
+| Sound Mode Wheel | App Drawer Wheel | AI Stage (`ASK` & `SCREEN`) |
+| :---: | :---: | :---: |
+| <img src="screenshots/sound-mode.png" width="240" alt="Sound Mode Wheel" /> | <img src="screenshots/app-drawer.png" width="240" alt="App Drawer Wheel" /> | <img src="screenshots/ai-stage.png" width="240" alt="AI Stage" /> |
+
 ## Features
 - **Edge-Blended Notch & Circle Dial UI**: Organic S-curve edge capsule and Hakuspace-inspired segmented Circle Dial overlay.
 - **Customizable Per-Capsule Workflows**: Start with zero default capsules and create unlimited capsules with selectable **UI Appearance** (`Blend Capsule` or `Circle Dial`), **Features Shown** (`Mode`, `Apps`, `VOL/BRI`, `Actions`, and `AI` in `BLEND AI`), and **Toggle Gesture** (`Press`, `Press & Hold`, or `Both`).
