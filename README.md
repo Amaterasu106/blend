@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/blend-logo.png" width="160" alt="BLEND Logo" />
+</p>
+
 # BLEND
 
 Zero-bloat, pure OLED (`#000000` / `#FFFFFF`) Android edge-overlay switcher and quick-control launcher written in **Kotlin + Jetpack Compose** (minSdk 26, targetSdk 35).
