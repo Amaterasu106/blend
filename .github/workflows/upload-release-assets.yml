@@ -1,0 +1,46 @@
+name: Upload Release APKs
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to upload APKs from releases/<tag>/
+        required: true
+        type: string
+        default: v1.5.0
+
+permissions:
+  contents: write
+
+jobs:
+  upload-apks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Upload APK assets to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$TAG" =~ ^[A-Za-z0-9._-]+$ ]]; then
+            echo "Invalid tag name: $TAG" >&2
+            exit 1
+          fi
+
+          shopt -s nullglob
+          apks=("releases/${TAG}"/*.apk)
+          if [ ${#apks[@]} -eq 0 ]; then
+            echo "No APK files found in releases/${TAG}/" >&2
+            exit 1
+          fi
+
+          echo "Uploading ${#apks[@]} APK(s) to release ${TAG}:"
+          sha256sum "${apks[@]}"
+          gh release upload "$TAG" "${apks[@]}" --clobber
+          gh release view "$TAG" --json tagName,url,assets
